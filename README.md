@@ -1,17 +1,45 @@
-# task_mate
+# TaskMate – Task Management Application
 
-A new Flutter project.
+## Project Description
+TaskMate is a Flutter-based task management application designed to help users organize, manage, and track their daily tasks easily.
 
-## Getting Started
+## Features
+- Add new tasks
+- Edit existing tasks
+- Delete tasks
+- Mark tasks as completed
+- Search and filter tasks
+- View task details
+- Set task due dates
+- View task statistics and progress
+- Save tasks locally
+- Loading screen
 
-This project is a starting point for a Flutter application.
+## Technologies Used
+- Flutter
+- Dart
+- Visual Studio Code
+- Shared Preferences
 
-A few resources to get you started if this is your first Flutter project:
+## Screens
+1. Home Screen
+2. Task Details Screen
+3. Add Task Screen
+4. Edit Task Screen
+5. Statistics Screen
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Assets
+- Local image assets
+- Nunito custom font
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Installation
+1. Download or clone this repository.
+2. Open the project folder in Visual Studio Code.
+3. Run flutter pub get.
+4. Run flutter run.
+
+## Developer
+PC16 – Enciso
+
+## Project Type
+PC 16 Final Project
