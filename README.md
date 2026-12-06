@@ -66,9 +66,6 @@ Installation
 3. Run "flutter pub get".
 4. Run "flutter run".
 
-Developer
-
-PC16 – Enciso
 
 Project Type
 
